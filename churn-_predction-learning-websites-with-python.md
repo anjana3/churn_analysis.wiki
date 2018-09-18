@@ -15,3 +15,5 @@ http://blog.keyrus.co.uk/a_simple_approach_to_predicting_customer_churn.html
 (codes for **k-nearest** ,**randomforest** in **python**)
 
 > http://blog.yhat.com/posts/predicting-customer-churn-with-sklearn.html
+
+> https://www.datacamp.com/community/tutorials/predicting-employee-churn-python
