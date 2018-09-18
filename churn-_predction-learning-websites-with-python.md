@@ -11,3 +11,7 @@ Welcome to the churn_analysis wiki!
 (code for **random forest classificaton** in **python**)
 
 http://blog.keyrus.co.uk/a_simple_approach_to_predicting_customer_churn.html
+
+(codes for **k-nearest** ,**randomforest** in **python**)
+
+> http://blog.yhat.com/posts/predicting-customer-churn-with-sklearn.html
