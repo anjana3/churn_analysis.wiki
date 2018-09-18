@@ -7,3 +7,7 @@ Welcome to the churn_analysis wiki!
 (code in **python** churn **random forest**)
 
 > http://blog.keyrus.co.uk/a_simple_approach_to_predicting_customer_churn.html
+
+(code for **random forest classificaton** in **python**)
+
+http://blog.keyrus.co.uk/a_simple_approach_to_predicting_customer_churn.html
